@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0039-combination-sum) |
 | [0051-n-queens](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0051-n-queens) |
 | [0152-maximum-product-subarray](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0152-maximum-product-subarray) |
+| [0217-contains-duplicate](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0217-contains-duplicate) |
 | [0322-coin-change](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0322-coin-change) |
 | [2965-find-missing-and-repeated-values](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/2965-find-missing-and-repeated-values) |
 ## Dynamic Programming
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0217-contains-duplicate) |
 | [0567-permutation-in-string](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0567-permutation-in-string) |
 | [2965-find-missing-and-repeated-values](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/2965-find-missing-and-repeated-values) |
 ## Two Pointers
@@ -73,4 +75,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0225-implement-stack-using-queues) |
+## Sorting
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0217-contains-duplicate) |
 <!---LeetCode Topics End-->
