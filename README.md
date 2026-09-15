@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0033-search-in-rotated-sorted-array) |
 | [0039-combination-sum](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0039-combination-sum) |
 | [0051-n-queens](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0051-n-queens) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0152-maximum-product-subarray) |
 | [0217-contains-duplicate](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0217-contains-duplicate) |
 | [0322-coin-change](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0322-coin-change) |
@@ -15,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0152-maximum-product-subarray) |
 | [0322-coin-change](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0322-coin-change) |
 ## Breadth-First Search
