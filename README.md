@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0051-n-queens) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0152-maximum-product-subarray) |
+| [0189-rotate-array](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0217-contains-duplicate) |
 | [0322-coin-change](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0322-coin-change) |
 | [2965-find-missing-and-repeated-values](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/2965-find-missing-and-repeated-values) |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0189-rotate-array) |
 | [0567-permutation-in-string](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0567-permutation-in-string) |
 ## String
 |  |
@@ -51,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0189-rotate-array) |
 | [2965-find-missing-and-repeated-values](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/2965-find-missing-and-repeated-values) |
 ## Matrix
 |  |
