@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0217-contains-duplicate) |
 | [0322-coin-change](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0322-coin-change) |
+| [1004-max-consecutive-ones-iii](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/1004-max-consecutive-ones-iii) |
 | [2965-find-missing-and-repeated-values](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/2965-find-missing-and-repeated-values) |
 ## Dynamic Programming
 |  |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0567-permutation-in-string](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0567-permutation-in-string) |
+| [1004-max-consecutive-ones-iii](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/1004-max-consecutive-ones-iii) |
 ## Math
 |  |
 | ------- |
@@ -64,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0004-median-of-two-sorted-arrays) |
 | [0033-search-in-rotated-sorted-array](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0033-search-in-rotated-sorted-array) |
+| [1004-max-consecutive-ones-iii](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/1004-max-consecutive-ones-iii) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -95,4 +98,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Prefix Sum
+|  |
+| ------- |
+| [1004-max-consecutive-ones-iii](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/1004-max-consecutive-ones-iii) |
 <!---LeetCode Topics End-->
