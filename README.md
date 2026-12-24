@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0051-n-queens) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0152-maximum-product-subarray) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0217-contains-duplicate) |
 | [0322-coin-change](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0322-coin-change) |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0189-rotate-array) |
 | [0567-permutation-in-string](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0567-permutation-in-string) |
 ## String
@@ -66,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0004-median-of-two-sorted-arrays) |
 | [0033-search-in-rotated-sorted-array](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0033-search-in-rotated-sorted-array) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [1004-max-consecutive-ones-iii](https://github.com/ankitbhardwaj7488-afk/leetcode_progress/tree/master/1004-max-consecutive-ones-iii) |
 ## Divide and Conquer
 |  |
